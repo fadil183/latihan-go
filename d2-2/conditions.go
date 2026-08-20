@@ -62,4 +62,26 @@ func main() {
 			fmt.Println("you need to learn more")
 		}
 	}
+
+	/* LOOPING  */
+	for i := 0; i < 3; i++ {
+		fmt.Println("Angka", i)
+	}
+
+	/* #2 Loopings */
+	i := 0
+	for i < 3 {
+
+		i++
+	}
+
+	/* #2 Loopings */
+	j := 0
+	for {
+
+		if j == 3 {
+			break
+		}
+		j++
+	}
 }
